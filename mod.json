@@ -1,0 +1,21 @@
+{
+  "geode": "5.0.0",
+  "gd": {
+    "android": "2.2081",
+    "win": "2.2081"
+  },
+  "id": "pepitogamer.chatgpt-tools",
+  "name": "ChatGPT Tools",
+  "version": "1.0.0",
+  "developer": "pepitogamer2381618-maker",
+  "description": "A collection of experimental Geometry Dash tools. Includes a basic no-death toggle.",
+  "repository": "https://github.com/pepitogamer2381618-maker/Chatgpt-tools",
+  "settings": {
+    "noclipEnabled": {
+      "name": "Noclip básico",
+      "description": "Evita la muerte al activar el ajuste. No elimina todas las colisiones.",
+      "type": "bool",
+      "default": false
+    }
+  }
+}
