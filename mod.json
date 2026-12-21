@@ -6,14 +6,44 @@
   },
   "id": "pepitogamer.chatgpt-tools",
   "name": "ChatGPT Tools",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "developer": "pepitogamer2381618-maker",
-  "description": "A collection of experimental Geometry Dash tools. Includes a basic no-death toggle.",
+  "description": "A Geometry Dash utility mod with configurable experimental tools.",
   "repository": "https://github.com/pepitogamer2381618-maker/Chatgpt-tools",
   "settings": {
     "noclipEnabled": {
-      "name": "Noclip básico",
-      "description": "Evita la muerte al activar el ajuste. No elimina todas las colisiones.",
+      "name": "No Death (noclip básico)",
+      "description": "Evita la rutina de muerte; no elimina todas las colisiones.",
+      "type": "bool",
+      "default": false
+    },
+    "speedhackEnabled": {
+      "name": "Speedhack",
+      "description": "Interruptor experimental; la función de velocidad aún no está implementada.",
+      "type": "bool",
+      "default": false
+    },
+    "hitboxViewerEnabled": {
+      "name": "Hitbox Viewer",
+      "description": "Interruptor experimental; visualización de hitboxes pendiente.",
+      "type": "bool",
+      "default": false
+    },
+    "fpsCounterEnabled": {
+      "name": "FPS Counter",
+      "description": "Interruptor experimental; contador en pantalla pendiente.",
+      "type": "bool",
+      "default": false
+    },
+    "practiceMusicSyncEnabled": {
+      "name": "Practice Music Sync",
+      "description": "Interruptor experimental; sincronización pendiente.",
+      "type": "bool",
+      "default": false
+    },
+    "startPosSwitcherEnabled": {
+      "name": "StartPos Switcher",
+      "description": "Interruptor experimental; selector de StartPos pendiente.",
       "type": "bool",
       "default": false
     }
